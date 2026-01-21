@@ -1,0 +1,24 @@
+{
+  "bookings": [
+    {
+      "id": "booking-1768937977391",
+      "name": "Test User",
+      "email": "test@test.com",
+      "phone": "+381641234567",
+      "service": "Tarot Reading",
+      "serviceId": "tarot",
+      "date": "2026-01-25T09:00:00.000Z",
+      "endTime": "2026-01-25T09:45:00.000Z",
+      "duration": 45,
+      "message": "",
+      "status": "confirmed",
+      "calendarEventId": "t04du7n8jnbvec6604od20d2fc",
+      "createdAt": "2026-01-20T19:39:37.392Z",
+      "emailSent": false,
+      "smsSent": false,
+      "formattedDate": "Sunday, January 25, 2026",
+      "formattedTime": "10:00 AM",
+      "confirmedAt": "2026-01-20T19:40:44.674Z"
+    }
+  ]
+}

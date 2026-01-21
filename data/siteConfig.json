@@ -1,0 +1,265 @@
+{
+  "heroTitle": "AVALA HALO HALO",
+  "heroSubtitle": "Mystical Tarot Readings & Ethereal Photography",
+  "heroButtonText": "Begin Your Journey YYY",
+  "aboutTitle": "About the Seer YYY",
+  "aboutText": "For over a decade, I have walked the path between worlds, interpreting the whispers of the cosmos and translating celestial messages for those who seek guidance.",
+  "aboutSubtext": "Every reading is a sacred conversation with the universe.",
+  "aboutImage": "/uploads/general/1768421347366441-1768938617685-hb3wpw.jpg",
+  "aboutImageSize": "medium",
+  "services": [
+    {
+      "id": "tarot",
+      "title": "Tarot Reading",
+      "description": "Unlock the secrets of the cosmos with a personalized tarot session.",
+      "price": "$75",
+      "duration": "45 min",
+      "icon": "tarot",
+      "enabled": true
+    },
+    {
+      "id": "photography",
+      "title": "Astral Photography",
+      "description": "Capture your ethereal essence in a cosmic photography session.",
+      "price": "$150",
+      "duration": "90 min",
+      "icon": "camera",
+      "enabled": true
+    },
+    {
+      "id": "birthchart",
+      "title": "Birth Chart Analysis",
+      "description": "Discover the celestial blueprint of your soul.",
+      "price": "$100",
+      "duration": "60 min",
+      "icon": "stars",
+      "enabled": true
+    },
+    {
+      "id": "ceremony",
+      "title": "Full Moon Ceremony",
+      "description": "Join our sacred full moon gatherings for collective healing.",
+      "price": "$50",
+      "duration": "120 min",
+      "icon": "moon",
+      "enabled": true
+    }
+  ],
+  "availability": {
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "breakTime": {
+      "start": "12:00",
+      "end": "13:00"
+    },
+    "blockedDates": [],
+    "slotDuration": 60
+  },
+  "theme": {
+    "colors": {
+      "bgDeep": "#050510",
+      "haloCyan": "#00f0ff",
+      "cardGold": "#eebc51",
+      "textBlue": "#aeeeff"
+    },
+    "fonts": {
+      "heading": "Cinzel",
+      "body": "Montserrat"
+    },
+    "spacing": {
+      "sectionPadding": "5rem",
+      "cardPadding": "2rem",
+      "containerMaxWidth": "1200px"
+    }
+  },
+  "background": {
+    "gradient": {
+      "topColor": "#1a103c",
+      "middleColor": "#0a0820",
+      "bottomColor": "#050510",
+      "angle": 180
+    },
+    "stars": {
+      "enabled": true,
+      "count": 330,
+      "minSize": 0.5,
+      "maxSize": 1,
+      "sizeRandomness": 50,
+      "colors": [
+        "#ffffff",
+        "#fffb00",
+        "#00f0ff"
+      ],
+      "colorRandomness": 50,
+      "opacity": 1,
+      "opacityRandomness": 30,
+      "twinkle": {
+        "enabled": true,
+        "speed": 5,
+        "intensity": 50
+      },
+      "movement": {
+        "enabled": true,
+        "speed": 3,
+        "direction": "up",
+        "parallax": true
+      },
+      "layers": 5,
+      "color": "#ffffff",
+      "twinkleSpeed": 5
+    },
+    "shootingStars": {
+      "enabled": false,
+      "frequency": 11,
+      "speed": 1,
+      "length": 180,
+      "color": "#ffffff",
+      "glowIntensity": 50,
+      "angle": 45,
+      "randomAngle": false
+    },
+    "nebula": {
+      "enabled": true,
+      "color1": "#00f0ff",
+      "color2": "#eebc51",
+      "opacity": 1,
+      "blur": 70
+    }
+  },
+  "navigation": {
+    "logoText": "AVALA HALO",
+    "items": [
+      {
+        "id": "services",
+        "label": "Services",
+        "href": "#services",
+        "enabled": true,
+        "order": 0
+      },
+      {
+        "id": "about",
+        "label": "About",
+        "href": "#about",
+        "enabled": true,
+        "order": 1
+      }
+    ],
+    "ctaButton": {
+      "text": "Book a Reading",
+      "href": "#booking"
+    }
+  },
+  "homeSections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "enabled": true,
+      "order": 0
+    },
+    {
+      "id": "booking",
+      "type": "booking",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "services",
+      "type": "services",
+      "enabled": true,
+      "order": 3
+    }
+  ],
+  "customPages": [
+    {
+      "id": "page-1768942141830",
+      "title": "New Page",
+      "slug": "123",
+      "enabled": true,
+      "content": {
+        "heroTitle": "Page Title",
+        "heroSubtitle": "Page description goes here",
+        "sections": [
+          {
+            "id": "section-1768942687271",
+            "type": "gallery",
+            "enabled": true,
+            "order": 0,
+            "content": {
+              "type": "gallery",
+              "data": {
+                "images": [
+                  {
+                    "id": "img-1768942691080",
+                    "url": "/uploads/general/Screenshot-2026-01-16-at-12-04-21-1768942671734-6zty3g.png",
+                    "alt": "",
+                    "caption": "",
+                    "order": 0
+                  },
+                  {
+                    "id": "img-1768942692644",
+                    "url": "/uploads/general/Screenshot-2026-01-16-at-11-53-17-1768942671734-g22ey6.png",
+                    "alt": "",
+                    "caption": "",
+                    "order": 1
+                  },
+                  {
+                    "id": "img-1768942693804",
+                    "url": "/uploads/general/Screenshot-2026-01-11-at-21-46-28-1768942671732-s0e1ze.png",
+                    "alt": "",
+                    "caption": "",
+                    "order": 2
+                  },
+                  {
+                    "id": "img-1768942695261",
+                    "url": "/uploads/general/DSC01584-1768942671728-phtlw7.jpg",
+                    "alt": "",
+                    "caption": "",
+                    "order": 3
+                  },
+                  {
+                    "id": "img-1768942696653",
+                    "url": "/uploads/general/DSC01572-1768942671724-qewbk.jpg",
+                    "alt": "",
+                    "caption": "",
+                    "order": 4
+                  },
+                  {
+                    "id": "img-1768942698137",
+                    "url": "/uploads/general/1768421347366441-1768938617685-hb3wpw.jpg",
+                    "alt": "",
+                    "caption": "",
+                    "order": 5
+                  }
+                ],
+                "layout": "masonry",
+                "gap": "medium",
+                "aspectRatio": "square",
+                "showCaptions": true,
+                "enableLightbox": true,
+                "hoverEffect": "zoom"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "siteName": "Avala Halo",
+  "siteDescription": "Mystical Tarot Readings & Ethereal Photography",
+  "footerText": "© 2026 Avala Halo. All rights reserved."
+}
